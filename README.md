@@ -7,5 +7,7 @@ I'm a Full-Stack Developer currently mastering the MERN stack. I love building a
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 
-### 📊 My Progress
-![Stats](https://github-readme-stats.vercel.app/api?username=favourinyangii&show_icons=true&theme=radical)
+### 📊 GitHub Stats
+![favourInyangii's Stats](https://github-readme-stats.vercel.app/api?username=favourInyangii&show_icons=true&theme=tokyonight)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=favourInyangii&layout=compact&theme=tokyonight)
